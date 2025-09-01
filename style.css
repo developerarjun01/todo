@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    width: 100vw;
+    height: 100vh;
+}
+.contain {
+    position: relative;
+    border-radius: 7px;
+    overflow-y:scroll;
+    
+}
+.contain img{  
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    /* top: 50%; */
+    z-index: 2000 !important;
+    
+    
+    
+
+}
